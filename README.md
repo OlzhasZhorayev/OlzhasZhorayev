@@ -36,7 +36,7 @@ I’ve worked on research and policy projects in developed and developing countr
 
 ## Awards and Fellowships
 
-I am the recipient of the [2024 CESS Graduate Student Paper Award](https://centraleurasia.org/awards/grad-paper/), which recognizes [exceptional graduate papers](https://centraleurasia.org/awards/all-graduate-student-paper-award-winners/) presented at Central Eurasian Studies Society conferences, and the [2019 Chevening Scholarship](https://www.chevening.org/scholarships/), a competitive UK Government award that funded my master’s degree at King’s College London.
+I am the recipient of the [2024 CESS Graduate Student Paper Award](https://centraleurasia.org/awards/all-graduate-student-paper-award-winners/), which recognizes [exceptional graduate papers](https://centraleurasia.org/awards/grad-paper/) presented at Central Eurasian Studies Society conferences, and the [2019 Chevening Scholarship](https://www.chevening.org/scholarships/), a competitive UK Government award that funded my master’s degree at King’s College London.
 
 My other competitive awards and fellowships include:
 
