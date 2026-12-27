@@ -6,7 +6,7 @@ My work is primarily quantitative and draws on **causal inference, biostatistics
 
 My research focuses on **policy evaluation** and how reforms and programs shape people’s well-being across populations and places. Recent projects include health and education policy, public spending, and public service delivery. I collaborate with clinicians to study patient outcomes.
 
-I am also interested in how **artificial intelligence (AI)** can help researchers synthesize evidence to advance science and inform policy and practice. My current work includes developing AI tools for **scientific evidence synthesis**, including systematic reviews and meta-analyses. I evaluate the reliability and accuracy of **large language models (LLMs)** in screening studies and extracting both structured and unstructured data from research papers and reports.
+I am also interested in how **artificial intelligence (AI)** can help researchers synthesize evidence to advance science and inform policy and practice. As part of this work, I am developing AI tools for **scientific evidence synthesis**, including systematic reviews and meta-analyses. I evaluate the reliability and accuracy of **large language models (LLMs)** in screening studies and extracting both structured and unstructured data from research papers and reports.
 
 I built Python workflows that use LLMs via APIs to extract and analyze textual and visual information from documents. I standardized prompts, automated checks on model outputs, and used statistical methods to assess LLM reliability and predictive performance.
 
@@ -14,7 +14,7 @@ I use **Stata**, **R**, and **Python** to process and analyze data and develop r
 
 ## Professional Experience
 
-I have worked on research and policy projects in developed and developing countries, including the United States, the United Kingdom, Kazakhstan, and Vietnam. Previously, I served as a Senior Policy Analyst in the **[Executive Office of the President of Kazakhstan](https://akorda.kz/kz/executive_office/about_executive_office)**, where I led evaluations of government policies and programs. As a research consultant with the **[World Bank Group](https://www.worldbank.org/ext/en/topic/education)** in Washington, DC, I built cross-country datasets, conducted meta-analyses, and evaluated the cost-effectiveness of public programs.
+I have worked on research and policy projects in developed and developing countries, including the United States, the United Kingdom, Kazakhstan, and Vietnam. Previously, I served as a Senior Policy Analyst in the **[Executive Office of the President of Kazakhstan](https://akorda.kz/en/executive_office/executive_office_stucture)**, where I led evaluations of government policies and programs. As a research consultant with the **[World Bank Group](https://www.worldbank.org/ext/en/topic/education)** in Washington, DC, I built cross-country datasets, conducted meta-analyses, and evaluated the cost-effectiveness of public programs.
 
 ## Reproducibility Packages
 
